@@ -1,0 +1,51 @@
+{
+  "updated": "2026-12-16 (recorded morning briefing)",
+  "notice": "Initial snapshot from the recorded morning task; daily publishing not yet tested.",
+  "stories": [
+    {
+      "category": "AI",
+      "date": "Dec 15",
+      "title": "University of Toronto establishes AI security institute",
+      "summary": "The recorded briefing reports a $20 million initiative.",
+      "why": "Research into secure AI systems.",
+      "source": "https://academica.ca/top_ten/december-15-2026/"
+    },
+    {
+      "category": "Finance",
+      "date": "Dec 15",
+      "title": "Bank of Canada discusses AI-related financial stability risks",
+      "summary": "The briefing highlights financial exposure and cybersecurity.",
+      "why": "AI infrastructure financing may create broader risks.",
+      "source": "https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/"
+    },
+    {
+      "category": "Climate science",
+      "date": "Dec 15",
+      "title": "Research into converting carbon dioxide into useful materials",
+      "summary": "The briefing describes a chemical and microbial process.",
+      "why": "Potential carbon capture applications; economics remain uncertain.",
+      "source": "https://news.stanford.edu/stories/2026/12/carbon-dioxide-recycled-material-electronics-infrastructure"
+    },
+    {
+      "category": "Space",
+      "date": "Dec 16",
+      "title": "MDA Space expands Earth observation business",
+      "summary": "The briefing reports acquisition of a majority stake in CLS.",
+      "why": "Geospatial analytics and environmental monitoring.",
+      "source": "https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797"
+    },
+    {
+      "category": "Global",
+      "date": "Dec 15",
+      "title": "International disagreement over AI regulation",
+      "summary": "The briefing reports diverging approaches to AI governance.",
+      "why": "Potential implications for cross-border compliance.",
+      "source": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+    }
+  ],
+  "research": {
+    "title": "Artificial intelligence drives divergent emission futures",
+    "summary": "Research spotlight from the recorded briefing; findings not independently reviewed.",
+    "source": "https://www.nature.com/articles/s41558-026-02793-9"
+  }
+}
