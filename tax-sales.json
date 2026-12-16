@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-16 (inventory and budget refresh)",
   "notice": "Maximum minimum tender $50,000 CAD. All matching advertised records from retained inventory; confirm status with municipality before bidding. Photos are linked from original sources.",
-  "coverage": "20 matching records from existing 27-record inventory and public listings; premium coverage unknown. Acreage is not estimated when unavailable. Some external images may not load.",
+  "coverage": "20 matching records from existing 27-record inventory and public listings; premium coverage unknown. Acreage is not estimated when unavailable. Some external images may not load. Municipal links matched to current sale notices for 13 records; Spanish's municipal notice could not be retrieved, so the official provincial Gazette notice is supplied instead.",
   "properties": [
     {
       "address": "106 Public Rd",
@@ -17,11 +17,12 @@
       "pin": "PIN 31421-0304",
       "notes": "Gazette; mobile homes excluded by notice.",
       "source": "https://taxsaleshub.ca/ontario/",
-      "municipal": "https://www.townofspanish.com/",
+      "municipal": null,
       "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
       "map": "https://www.google.com/maps/search/?api=1&query=106%20Public%20Rd%2C%20Spanish%2C%20Ontario%2C%20Canada",
       "photo": "https://taxsaleshub.ca/media/v5ndnvuk/1.jpg?color=fff&dropshadow=true&fontopacity=60&fontsize=18&fontstyle=italic&format=webp&height=290&textposition=%2820%2C+20%29&watermark=taxsaleshub.ca&width=350",
-      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified."
+      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified.",
+      "municipalLabel": "Municipal notice unavailable"
     },
     {
       "address": "1971 Muskoka Rd 169, Torrance",
@@ -41,7 +42,8 @@
       "tenderPackage": "https://www.gravenhurst.ca/living-here/property-taxes/tax-sales/",
       "map": "https://www.google.com/maps/search/?api=1&query=1971%20Muskoka%20Rd%20169%2C%20Torrance%2C%20Gravenhurst%2C%20Ontario%2C%20Canada",
       "photo": "https://www.ontariotaxsales.ca/wp-content/uploads/MAGT25-024P.jpg",
-      "photoSource": "OntarioTaxSales.ca aerial imagery, spring 2023; approximate boundaries, not a survey."
+      "photoSource": "OntarioTaxSales.ca aerial imagery, spring 2023; approximate boundaries, not a survey.",
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "17 Public Rd",
@@ -57,11 +59,12 @@
       "pin": "PIN 31421-0643",
       "notes": "Gazette; mobile homes excluded by notice.",
       "source": "https://taxsaleshub.ca/ontario/",
-      "municipal": "https://www.townofspanish.com/",
+      "municipal": null,
       "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
       "map": "https://www.google.com/maps/search/?api=1&query=17%20Public%20Rd%2C%20Spanish%2C%20Ontario%2C%20Canada",
       "photo": "https://taxsaleshub.ca/media/rc2hdywd/1.jpg?color=fff&dropshadow=true&fontopacity=60&fontsize=18&fontstyle=italic&format=webp&height=290&textposition=%2820%2C+20%29&watermark=taxsaleshub.ca&width=350",
-      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified."
+      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified.",
+      "municipalLabel": "Municipal notice unavailable"
     },
     {
       "address": "No municipal address",
@@ -77,11 +80,12 @@
       "pin": "PIN 31421-0818",
       "notes": "Gazette; mobile homes excluded by notice.",
       "source": "https://taxsaleshub.ca/ontario/",
-      "municipal": "https://www.townofspanish.com/",
+      "municipal": null,
       "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
       "map": null,
       "photo": "https://taxsaleshub.ca/media/1z1ojaia/1.jpg?color=fff&dropshadow=true&fontopacity=60&fontsize=18&fontstyle=italic&format=webp&height=290&textposition=%2820%2C+20%29&watermark=taxsaleshub.ca&width=350",
-      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified."
+      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified.",
+      "municipalLabel": "Municipal notice unavailable"
     },
     {
       "address": "No civic address",
@@ -97,11 +101,12 @@
       "pin": "PIN 31421-0816",
       "notes": "Gazette; mobile homes excluded by notice.",
       "source": "https://taxsaleshub.ca/ontario/",
-      "municipal": "https://www.townofspanish.com/",
+      "municipal": null,
       "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
       "map": null,
       "photo": "https://taxsaleshub.ca/media/hnijkunj/1.jpg?color=fff&dropshadow=true&fontopacity=60&fontsize=18&fontstyle=italic&format=webp&height=290&textposition=%2820%2C+20%29&watermark=taxsaleshub.ca&width=350",
-      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified."
+      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified.",
+      "municipalLabel": "Municipal notice unavailable"
     },
     {
       "address": "John St lot 2",
@@ -117,11 +122,12 @@
       "pin": "PIN 52081-0217",
       "notes": "Gazette / TaxSales.ca / SaleRolls",
       "source": "https://taxsales.ca/ontario/magnetawan/",
-      "municipal": "https://magnetawan.com/government/rfp-tenders",
-      "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
+      "municipal": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
+      "tenderPackage": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
       "map": null,
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "John St lot 3",
@@ -137,11 +143,12 @@
       "pin": "PIN 52081-0210",
       "notes": "Gazette / TaxSales.ca / SaleRolls",
       "source": "https://taxsales.ca/ontario/magnetawan/",
-      "municipal": "https://magnetawan.com/government/rfp-tenders",
-      "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
+      "municipal": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
+      "tenderPackage": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
       "map": null,
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "North St lot 1",
@@ -157,11 +164,12 @@
       "pin": "PIN 52081-0249 / roll 4944-020-001-00102-0000",
       "notes": "Gazette / TaxSales.ca / SaleRolls",
       "source": "https://taxsales.ca/ontario/magnetawan/",
-      "municipal": "https://magnetawan.com/government/rfp-tenders",
-      "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
+      "municipal": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
+      "tenderPackage": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
       "map": null,
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "Highway 17 E",
@@ -177,11 +185,12 @@
       "pin": "PIN 31421-0095",
       "notes": "Gazette; mobile homes excluded by notice.",
       "source": "https://taxsaleshub.ca/ontario/",
-      "municipal": "https://www.townofspanish.com/",
+      "municipal": null,
       "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
       "map": null,
       "photo": "https://taxsaleshub.ca/media/idzipu3d/1.jpg?color=fff&dropshadow=true&fontopacity=60&fontsize=18&fontstyle=italic&format=webp&height=290&textposition=%2820%2C+20%29&watermark=taxsaleshub.ca&width=350",
-      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified."
+      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified.",
+      "municipalLabel": "Municipal notice unavailable"
     },
     {
       "address": "Point Rd",
@@ -197,11 +206,12 @@
       "pin": "PIN 52086-0059",
       "notes": "Gazette",
       "source": "https://taxsales.ca/ontario/magnetawan/",
-      "municipal": "https://magnetawan.com/government/rfp-tenders",
-      "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
+      "municipal": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
+      "tenderPackage": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
       "map": null,
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "Lot 24 plan 319",
@@ -217,11 +227,12 @@
       "pin": "PIN 52081-0073 / roll 4944-020-002-27700-0000",
       "notes": "Gazette / TaxSales.ca / SaleRolls",
       "source": "https://taxsales.ca/ontario/magnetawan/",
-      "municipal": "https://magnetawan.com/government/rfp-tenders",
-      "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
+      "municipal": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
+      "tenderPackage": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
       "map": null,
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "West Poverty Bay Rd",
@@ -237,11 +248,12 @@
       "pin": "PIN 52083-0117",
       "notes": "Gazette / TaxSales.ca / SaleRolls",
       "source": "https://taxsales.ca/ontario/magnetawan/",
-      "municipal": "https://magnetawan.com/government/rfp-tenders",
-      "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
+      "municipal": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
+      "tenderPackage": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
       "map": null,
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "1945 Highway 124",
@@ -257,11 +269,12 @@
       "pin": "PIN 52078-0343",
       "notes": "Gazette / SaleRolls",
       "source": "https://taxsales.ca/ontario/magnetawan/",
-      "municipal": "https://magnetawan.com/government/rfp-tenders",
-      "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
+      "municipal": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
+      "tenderPackage": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
       "map": "https://www.google.com/maps/search/?api=1&query=1945%20Highway%20124%2C%20Magnetawan%2C%20Ontario%2C%20Canada",
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "Lot 23 plan 319",
@@ -277,11 +290,12 @@
       "pin": "PIN 52081-0072 / roll 4944-020-002-27600-0000",
       "notes": "Gazette / TaxSales.ca / SaleRolls",
       "source": "https://taxsales.ca/ontario/magnetawan/",
-      "municipal": "https://magnetawan.com/government/rfp-tenders",
-      "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
+      "municipal": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
+      "tenderPackage": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
       "map": null,
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "Part lot 25 plan 110",
@@ -297,11 +311,12 @@
       "pin": "PIN 52087-0429 / roll 4944-030-007-06200-0000",
       "notes": "Gazette / TaxSales.ca / SaleRolls",
       "source": "https://taxsales.ca/ontario/magnetawan/",
-      "municipal": "https://magnetawan.com/government/rfp-tenders",
-      "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
+      "municipal": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
+      "tenderPackage": "https://magnetawan.com/government/rfp-tenders/2026-tenders-and-proposals/november-11-2026-sale-of-land-by-public-tender",
       "map": null,
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "27 Shedden Ave",
@@ -317,11 +332,12 @@
       "pin": "PIN 31421-0418",
       "notes": "Gazette; mobile homes excluded by notice.",
       "source": "https://taxsaleshub.ca/ontario/",
-      "municipal": "https://www.townofspanish.com/",
+      "municipal": null,
       "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
       "map": "https://www.google.com/maps/search/?api=1&query=27%20Shedden%20Ave%2C%20Spanish%2C%20Ontario%2C%20Canada",
       "photo": "https://taxsaleshub.ca/media/pqri5ydr/1.jpg?color=fff&dropshadow=true&fontopacity=60&fontsize=18&fontstyle=italic&format=webp&height=290&textposition=%2820%2C+20%29&watermark=taxsaleshub.ca&width=350",
-      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified."
+      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified.",
+      "municipalLabel": "Municipal notice unavailable"
     },
     {
       "address": "21 Public Rd",
@@ -337,11 +353,12 @@
       "pin": "PIN 31421-0187",
       "notes": "Gazette; mobile homes excluded by notice.",
       "source": "https://taxsaleshub.ca/ontario/",
-      "municipal": "https://www.townofspanish.com/",
+      "municipal": null,
       "tenderPackage": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-50-december-12-2026/sale-land-tax-arrears-public-tender",
       "map": "https://www.google.com/maps/search/?api=1&query=21%20Public%20Rd%2C%20Spanish%2C%20Ontario%2C%20Canada",
       "photo": "https://taxsaleshub.ca/media/cn1ny4vi/1.jpg?color=fff&dropshadow=true&fontopacity=60&fontsize=18&fontstyle=italic&format=webp&height=290&textposition=%2820%2C+20%29&watermark=taxsaleshub.ca&width=350",
-      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified."
+      "photoSource": "Tax Sales Hub listing image; image rendering and content not independently verified.",
+      "municipalLabel": "Municipal notice unavailable"
     },
     {
       "address": "18 Forest St",
@@ -361,7 +378,8 @@
       "tenderPackage": "https://www.parrysound.ca/town-services/property-taxes/",
       "map": "https://www.google.com/maps/search/?api=1&query=18%20Forest%20St%2C%20Parry%20Sound%2C%20Ontario%2C%20Canada",
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "2412 Highway 11 N, Kilworthy",
@@ -381,7 +399,8 @@
       "tenderPackage": "https://www.gravenhurst.ca/living-here/property-taxes/tax-sales/",
       "map": "https://www.google.com/maps/search/?api=1&query=2412%20Highway%2011%20N%2C%20Kilworthy%2C%20Gravenhurst%2C%20Ontario%2C%20Canada",
       "photo": "https://www.ontariotaxsales.ca/wp-content/uploads/MAGT25-032P.jpg",
-      "photoSource": "OntarioTaxSales.ca aerial imagery, spring 2023; approximate boundaries, not a survey."
+      "photoSource": "OntarioTaxSales.ca aerial imagery, spring 2023; approximate boundaries, not a survey.",
+      "municipalLabel": "Official municipal tax-sale notice"
     },
     {
       "address": "1000–1002 Geraldton Main St",
@@ -401,7 +420,8 @@
       "tenderPackage": "https://www.greenstone.ca/living-here/property-taxes/tax-sales/",
       "map": null,
       "photo": null,
-      "photoSource": null
+      "photoSource": null,
+      "municipalLabel": "Official municipal tax-sale notice"
     }
   ]
 }
