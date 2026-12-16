@@ -1,0 +1,51 @@
+{
+  "updated": "2026-12-16 (partial initial snapshot)",
+  "notice": "Initial snapshot: four Ottawa listings from the recorded morning briefing, not the full 26 advertised properties. Municipal status was not verified. Daily refresh pending.",
+  "coverage": "Recorded morning task result only; additional listings and acreage not yet loaded.",
+  "properties": [
+    {
+      "address": "0 Leonard Ave",
+      "tender": 58448.16,
+      "assessed": 113000,
+      "municipality": "Ottawa",
+      "district": "Ottawa",
+      "deadline": "2026-12-17T15:00:00-05:00",
+      "deadlineText": "Dec 17, 2026, 3 PM",
+      "status": "Unverified",
+      "notes": "Advertised; municipal status not independently verified."
+    },
+    {
+      "address": "1256 Yorks Corners Rd",
+      "tender": 99303.22,
+      "assessed": 453000,
+      "municipality": "Ottawa",
+      "district": "Ottawa",
+      "deadline": "2026-12-17T15:00:00-05:00",
+      "deadlineText": "Dec 17, 2026, 3 PM",
+      "status": "Unverified",
+      "notes": "Advertised; municipal status not independently verified."
+    },
+    {
+      "address": "824 Eastvale Dr",
+      "tender": 120941.9,
+      "assessed": 344000,
+      "municipality": "Ottawa",
+      "district": "Ottawa",
+      "deadline": "2026-12-17T15:00:00-05:00",
+      "deadlineText": "Dec 17, 2026, 3 PM",
+      "status": "Unverified",
+      "notes": "Advertised; municipal status not independently verified."
+    },
+    {
+      "address": "22 Maple Stand Way",
+      "tender": 131294.07,
+      "assessed": 437000,
+      "municipality": "Ottawa",
+      "district": "Ottawa",
+      "deadline": "2026-12-17T15:00:00-05:00",
+      "deadlineText": "Dec 17, 2026, 3 PM",
+      "status": "Unverified",
+      "notes": "Advertised; municipal status not independently verified."
+    }
+  ]
+}
