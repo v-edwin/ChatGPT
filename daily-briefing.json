@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-17 08:13 EST (Toronto)",
-  "notice": "New developments reported December 15–17. Market figures are time-specific; research estimates are not forecasts for Canada.",
+  "updated": "2026-12-18 08:38 EST (Toronto)",
+  "notice": "Developments reported December 17–18. Market figures are premarket snapshots; scientific hypotheses require validation.",
   "stories": [
     {
-      "category": "Climate science",
-      "date": "Dec 16",
-      "title": "Pacific temperature patterns linked to western wildfire growth",
-      "summary": "Columbia University reports that a persistent La Niña-like Pacific temperature pattern contributed about one-fifth of the increase in western US burned area between 1984 and 2022.",
-      "why": "Ocean temperature patterns may improve wildfire risk models; the result is not a Canadian forecast.",
-      "source": "https://news.climate.columbia.edu/2026/12/16/study-links-a-la-nina-like-pacific-ocean-trend-to-western-wildfire-growth/"
+      "category": "AI and science",
+      "date": "Dec 17",
+      "title": "Anthropic offers up to $100 million for AI-generated biology hypotheses",
+      "summary": "Claude Conjectures publishes hundreds of curated candidate findings from genomic data, with grants for experimental testing.",
+      "why": "AI can accelerate hypothesis generation, but the candidates are not established discoveries.",
+      "source": "https://www.anthropic.com/conjectures"
     },
     {
-      "category": "AI chips",
-      "date": "Dec 16",
-      "title": "Micron rallies following $8.5 billion Apple agreement",
-      "summary": "Reuters reported a semiconductor-led US market rally following the agreement.",
-      "why": "Memory supply agreements illustrate the importance of hardware supply chains.",
-      "source": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+      "category": "Canada and cybersecurity",
+      "date": "Dec 18",
+      "title": "Canada urges preparedness for digital disruptions",
+      "summary": "Associated Press reports that the prime minister warned cyberattacks could interrupt essential services and recommended basic household preparedness. No imminent attack was announced.",
+      "why": "Offline contacts, essential records and modest cash can help during outages.",
+      "source": "https://apnews.com/article/0596e3a38bed8e6a0b7f6a12c391e4a5"
     },
     {
-      "category": "Canada and AI",
-      "date": "Dec 15",
-      "title": "Canada and South Korea sign AI cooperation memorandum",
-      "summary": "The leaders welcomed an agreement on AI safety, governance and commercialization, and progress toward a critical minerals stockpiling plan targeted for early 2027.",
-      "why": "The partnership links AI research and industrial supply-chain resilience; the stockpiling plan is not finalized.",
-      "source": "https://www.pm.gc.ca/en/news/readouts/2026/12/15/prime-minister-carney-meets-president-republic-korea-lee-jae-myung"
+      "category": "Quantum technology",
+      "date": "Dec 17",
+      "title": "Canada and Singapore launch economic partnership",
+      "summary": "The countries announced a framework covering emerging technology, energy, investment and supply chains, including quantum research cooperation.",
+      "why": "Joint research and commercialization could strengthen Canadian quantum capabilities.",
+      "source": "https://www.pm.gc.ca/en/news/backgrounders/2026/12/17/prime-minister-carney-launches-economic-partnership-framework"
     },
     {
-      "category": "Canadian markets",
-      "date": "Dec 16",
-      "title": "Celestica jumps more than 13% as TSX edges higher",
-      "summary": "Reuters reported that the TSX closed up 0.06% at 34,241.10, while technology gained 1.5%.",
-      "why": "Canadian technology shares can respond strongly to US semiconductor sentiment.",
-      "source": "https://www.fidelity.com/news/article/international/202612161636RTRSNEWSCOMBINED_L6N47R18J_1"
+      "category": "Semiconductors and markets",
+      "date": "Dec 18",
+      "title": "Micron falls premarket despite earnings beat",
+      "summary": "Reuters reported a 5.3% premarket decline after Micron warned about export restrictions, Chinese demand and data-centre regulation.",
+      "why": "Strong earnings do not eliminate forward-looking demand and policy risks.",
+      "source": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
     }
   ],
   "research": {
-    "title": "Projected AMOC weakening linked to numerical rather than physical mixing",
-    "summary": "Published in Nature on December 16. In two ocean models, 60–80% of projected weakening in eddy-permitting simulations was associated with changes in numerical mixing. This identifies model uncertainty, not proof that real-world circulation will remain stable.",
-    "source": "https://www.nature.com/articles/s41586-026-11446-y"
+    "title": "Repeated marine heatwaves reorganize coral reefs for thermal resilience at the cost of diversity",
+    "summary": "Published December 17 in Nature Communications as an early peer-reviewed accepted article. The study reports a trade-off between thermal resilience and biodiversity under repeated marine heatwaves; resilience does not necessarily imply ecosystem recovery.",
+    "source": "https://www.nature.com/articles/s41467-026-81180-6"
   }
 }
