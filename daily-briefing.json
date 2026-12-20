@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-19 08:22 EST (Toronto)",
-  "notice": "Reports published December 18; market figures are Friday closing values. Research findings are not forecasts for Canada.",
+  "updated": "2026-12-20 08:14 EST (Toronto)",
+  "notice": "Newly featured reports from December 17–19. Plans and research hypotheses are not confirmed outcomes.",
   "stories": [
     {
-      "category": "Climate science",
-      "date": "Dec 18",
-      "title": "El Niño coincides with unusually rapid atmospheric CO₂ accumulation",
-      "summary": "Nature reports satellite measurements showing atmospheric CO₂ accumulation since August at nearly twice the average pace of the previous decade. Researchers attribute the surge to heat and dryness weakening natural carbon uptake.",
-      "why": "Carbon-cycle feedbacks may amplify warming; the attribution is a scientific interpretation, not a direct measurement of every carbon flux.",
-      "source": "https://www.nature.com/articles/d41586-026-04094-9"
+      "category": "Canada / Earth observation",
+      "date": "Dec 17",
+      "title": "MDA Space secures Indian radar-data customer",
+      "summary": "MDA announced a multi-year contract for CHORUS radar data with an undisclosed Indian customer. Commercial operations are expected in 2027.",
+      "why": "Radar imagery can support environmental monitoring even through clouds; the contract value was not disclosed.",
+      "source": "https://mda.space/article/mda-space-secures-international-multi-year-contract-for-mda-chorus-data"
     },
     {
-      "category": "AI research",
+      "category": "AI chips",
       "date": "Dec 18",
-      "title": "OpenAI studies human oversight of AI-led experiments",
-      "summary": "OpenAI announced research tracking experimental decisions made by Codex and whether human researchers can identify those decisions.",
-      "why": "Auditability matters when agents participate in experimental design; the announcement alone does not establish reliable oversight.",
-      "source": "https://openai.com/research/index/"
+      "title": "Huawei targets over two million AI chips in 2027",
+      "summary": "Reuters sources report a planned doubling of shipments, constrained by high-bandwidth memory and manufacturing capacity.",
+      "why": "Memory availability is a strategic bottleneck; the target is not a confirmed delivery forecast.",
+      "source": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
     },
     {
-      "category": "Canadian economy",
-      "date": "Dec 18",
-      "title": "Canadian retail sales decline 1% in October",
-      "summary": "Statistics Canada reported sales of C$74.4 billion, with volume down 1.3% and declines in seven of nine subsectors.",
-      "why": "The release indicates weaker consumer spending in October, not necessarily a continuing contraction.",
-      "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm"
+      "category": "Space technology",
+      "date": "Dec 19",
+      "title": "SpaceX launches 24 Amazon Leo satellites",
+      "summary": "A Falcon 9 carried 24 broadband satellites into orbit from Florida.",
+      "why": "The launch advances competition in low-Earth-orbit internet infrastructure.",
+      "source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
     },
     {
-      "category": "Markets and technology",
-      "date": "Dec 18",
-      "title": "TSX recovers as technology and energy shares rise",
-      "summary": "Reuters reported the TSX closed at 34,779.31, up 0.7% on Friday and 0.2% for the week. BlackBerry gained 8.7% after revenue exceeded estimates.",
-      "why": "The rebound illustrates the influence of technology and energy on Canadian equities; it does not establish a sustained recovery.",
-      "source": "https://www.fidelity.com/news/article/international/202612181641RTRSNEWSCOMBINED_L6N47T13C_1"
+      "category": "AI governance",
+      "date": "Dec 19",
+      "title": "Anthropic introduces restrictions on AI research use",
+      "summary": "TechCrunch reported new restrictions announced Friday on using Anthropic models for AI research.",
+      "why": "The rules raise questions about safety, competition and independent research access.",
+      "source": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
     }
   ],
   "research": {
-    "title": "Anthropogenic emissions amplify global soil moisture seasonality",
-    "summary": "Nature Communications, published online December 18: reanalysis and model experiments indicate widening wet-versus-dry seasonal soil moisture contrasts, attributed to greenhouse gases and aerosols. This is relevant to wildfire predictor selection, but Canadian regional validation is needed.",
-    "source": "https://doi.org/10.1038/s41467-026-80370-6"
+    "title": "Mars’ dynamic habitability, past and present",
+    "summary": "A Science review by Ehlmann and Wordsworth, reported December 19 by CU Boulder via ScienceDaily, synthesizes evidence of intermittent ancient habitable environments and considers possible present-day niches. No Martian life has been demonstrated.",
+    "source": "https://doi.org/10.1126/science.adp0865"
   }
 }
