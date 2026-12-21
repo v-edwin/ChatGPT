@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-20 08:14 EST (Toronto)",
-  "notice": "Newly featured reports from December 17–19. Plans and research hypotheses are not confirmed outcomes.",
+  "updated": "2026-12-21 08:51 EST (Toronto)",
+  "notice": "Four newly featured developments and one research paper. Reports dated December 17–21; launch timing is provisional.",
   "stories": [
     {
-      "category": "Canada / Earth observation",
+      "category": "AI chips / Markets",
+      "date": "Dec 21",
+      "title": "US Senate advances tighter AI chip export controls",
+      "summary": "The Senate passed measures restricting advanced chip and equipment exports to China. House approval remains necessary. European stocks rose about 0.5% Monday morning.",
+      "why": "Export rules and upcoming US inflation data remain risks for semiconductor valuations.",
+      "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+    },
+    {
+      "category": "Canada / Clean technology",
       "date": "Dec 17",
-      "title": "MDA Space secures Indian radar-data customer",
-      "summary": "MDA announced a multi-year contract for CHORUS radar data with an undisclosed Indian customer. Commercial operations are expected in 2027.",
-      "why": "Radar imagery can support environmental monitoring even through clouds; the contract value was not disclosed.",
-      "source": "https://mda.space/article/mda-space-secures-international-multi-year-contract-for-mda-chorus-data"
+      "title": "Arca secures US$84 million carbon removal agreement",
+      "summary": "Buyers contracted for about 171,000 tonnes of future carbon removal using Quebec mine waste, with delivery planned for 2031–2039.",
+      "why": "Mineralization could turn industrial waste into durable carbon storage; commercial output is not yet demonstrated.",
+      "source": "https://www.globenewswire.com/news-release/2026/12/17/3424101/0/en/arca-announces-landmark-carbon-removal-project-to-build-canada-s-next-clean-technology-industry.html"
     },
     {
-      "category": "AI chips",
-      "date": "Dec 18",
-      "title": "Huawei targets over two million AI chips in 2027",
-      "summary": "Reuters sources report a planned doubling of shipments, constrained by high-bandwidth memory and manufacturing capacity.",
-      "why": "Memory availability is a strategic bottleneck; the target is not a confirmed delivery forecast.",
-      "source": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
+      "category": "Space / Meteorology",
+      "date": "Dec 20–21",
+      "title": "European weather satellite launch rescheduled for tonight",
+      "summary": "Metop-SGB1 is scheduled to launch at 7:36 p.m. Toronto time after technical and weather delays.",
+      "why": "Its observations are intended to improve extreme-weather forecasts and climate monitoring. Launch is not yet confirmed.",
+      "source": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite"
     },
     {
-      "category": "Space technology",
-      "date": "Dec 19",
-      "title": "SpaceX launches 24 Amazon Leo satellites",
-      "summary": "A Falcon 9 carried 24 broadband satellites into orbit from Florida.",
-      "why": "The launch advances competition in low-Earth-orbit internet infrastructure.",
-      "source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
-    },
-    {
-      "category": "AI governance",
-      "date": "Dec 19",
-      "title": "Anthropic introduces restrictions on AI research use",
-      "summary": "TechCrunch reported new restrictions announced Friday on using Anthropic models for AI research.",
-      "why": "The rules raise questions about safety, competition and independent research access.",
-      "source": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+      "category": "Astronomy",
+      "date": "Dec 21–22",
+      "title": "Ursid meteor shower peaks tonight",
+      "summary": "Earth crosses debris from comet 8P/Tuttle overnight.",
+      "why": "A seasonal observing opportunity in Canada, subject to cloud cover and light pollution.",
+      "source": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect"
     }
   ],
   "research": {
-    "title": "Mars’ dynamic habitability, past and present",
-    "summary": "A Science review by Ehlmann and Wordsworth, reported December 19 by CU Boulder via ScienceDaily, synthesizes evidence of intermittent ancient habitable environments and considers possible present-day niches. No Martian life has been demonstrated.",
-    "source": "https://doi.org/10.1126/science.adp0865"
+    "title": "Forest thinning and wildfire do not increase surface-water diversions in California",
+    "summary": "Nature Communications, December 17: analysis of 2011–2024 watershed records found no increase in diversions associated with thinning or wildfire. Canadian applicability needs independent validation.",
+    "source": "https://www.nature.com/articles/s41467-026-80391-1"
   }
 }
