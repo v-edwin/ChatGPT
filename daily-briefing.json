@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-21 08:51 EST (Toronto)",
-  "notice": "Four newly featured developments and one research paper. Reports dated December 17–21; launch timing is provisional.",
+  "updated": "2026-12-22 08:14 EST (Toronto)",
+  "notice": "Four developments and one research paper, reported December 21–22.",
   "stories": [
     {
-      "category": "AI chips / Markets",
-      "date": "Dec 21",
-      "title": "US Senate advances tighter AI chip export controls",
-      "summary": "The Senate passed measures restricting advanced chip and equipment exports to China. House approval remains necessary. European stocks rose about 0.5% Monday morning.",
-      "why": "Export rules and upcoming US inflation data remain risks for semiconductor valuations.",
-      "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+      "category": "AI chips / Policy",
+      "date": "Dec 22",
+      "title": "US House approves tighter chip export controls",
+      "summary": "The House voted 331–0 after Senate passage. The bill goes to the president; it is not yet law.",
+      "why": "The measures could restrict overseas computing access for Chinese companies and affect equipment suppliers.",
+      "source": "https://ca.marketscreener.com/news/congress-turns-up-the-heat-on-the-ai-trade-ce7850d3dc81ff23"
+    },
+    {
+      "category": "Canada / Trade",
+      "date": "Dec 22",
+      "title": "Canadian trade diversification uneven across industries",
+      "summary": "Reuters reports that tariff-hit exports to the US fell C$19.29 billion in the first ten months of 2026 versus 2024, while exports of those goods elsewhere rose C$3.78 billion.",
+      "why": "Commodity export gains can conceal manufacturing weakness.",
+      "source": "https://www.reuters.com/markets/us/canada-diversifies-trade-tariff-free-sectors-while-manufacturers-struggle-2026-12-22/"
     },
     {
       "category": "Canada / Clean technology",
-      "date": "Dec 17",
-      "title": "Arca secures US$84 million carbon removal agreement",
-      "summary": "Buyers contracted for about 171,000 tonnes of future carbon removal using Quebec mine waste, with delivery planned for 2031–2039.",
-      "why": "Mineralization could turn industrial waste into durable carbon storage; commercial output is not yet demonstrated.",
-      "source": "https://www.globenewswire.com/news-release/2026/12/17/3424101/0/en/arca-announces-landmark-carbon-removal-project-to-build-canada-s-next-clean-technology-industry.html"
+      "date": "Dec 21",
+      "title": "Canada opens applications for up to C$1 billion in zero-emission transit funding",
+      "summary": "Planning and capital project applications are open under the Zero Emission Transit Fund.",
+      "why": "Potential demand for electric transit and charging infrastructure; funding is not yet awarded.",
+      "source": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/now-accepting-project-funding-applications-under-the-zero-emission-transit-fund.html"
     },
     {
-      "category": "Space / Meteorology",
-      "date": "Dec 20–21",
-      "title": "European weather satellite launch rescheduled for tonight",
-      "summary": "Metop-SGB1 is scheduled to launch at 7:36 p.m. Toronto time after technical and weather delays.",
-      "why": "Its observations are intended to improve extreme-weather forecasts and climate monitoring. Launch is not yet confirmed.",
-      "source": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite"
-    },
-    {
-      "category": "Astronomy",
-      "date": "Dec 21–22",
-      "title": "Ursid meteor shower peaks tonight",
-      "summary": "Earth crosses debris from comet 8P/Tuttle overnight.",
-      "why": "A seasonal observing opportunity in Canada, subject to cloud cover and light pollution.",
-      "source": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect"
+      "category": "AI / Markets",
+      "date": "Dec 21",
+      "title": "Anthropic shares fall on Nasdaq-100 debut",
+      "summary": "Reuters reported a sharp decline on the first day of index membership, after shares had risen 87% from their IPO price through Friday.",
+      "why": "Index inclusion does not guarantee price support.",
+      "source": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/"
     }
   ],
   "research": {
-    "title": "Forest thinning and wildfire do not increase surface-water diversions in California",
-    "summary": "Nature Communications, December 17: analysis of 2011–2024 watershed records found no increase in diversions associated with thinning or wildfire. Canadian applicability needs independent validation.",
-    "source": "https://www.nature.com/articles/s41467-026-80391-1"
+    "title": "Predicting unprecedented hot temperature extreme occurrences up to a year in advance",
+    "summary": "Nature Communications, Dec 21: initialized CMIP6 climate hindcasts showed predictive skill for next-year unprecedented heat in some predominantly tropical regions. This is not a validated Canadian forecast.",
+    "source": "https://www.nature.com/articles/s41467-026-80888-9"
   }
 }
