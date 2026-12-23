@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-22 08:14 EST (Toronto)",
-  "notice": "Four developments and one research paper, reported December 21–22.",
+  "updated": "2026-12-23 08:24 EST (Toronto)",
+  "notice": "Four developments and one research paper, dated December 21–23.",
   "stories": [
     {
-      "category": "AI chips / Policy",
+      "category": "AI / Toronto",
       "date": "Dec 22",
-      "title": "US House approves tighter chip export controls",
-      "summary": "The House voted 331–0 after Senate passage. The bill goes to the president; it is not yet law.",
-      "why": "The measures could restrict overseas computing access for Chinese companies and affect equipment suppliers.",
-      "source": "https://ca.marketscreener.com/news/congress-turns-up-the-heat-on-the-ai-trade-ce7850d3dc81ff23"
+      "title": "OpenAI announces Toronto office",
+      "summary": "OpenAI confirmed a Toronto expansion and substantial hiring plans. Global News reports capacity for about 100 staff; hiring timing is unspecified.",
+      "why": "New local AI career and research opportunities.",
+      "source": "https://openai.com/index/opening-an-openai-office-in-canada/"
     },
     {
-      "category": "Canada / Trade",
+      "category": "Space",
       "date": "Dec 22",
-      "title": "Canadian trade diversification uneven across industries",
-      "summary": "Reuters reports that tariff-hit exports to the US fell C$19.29 billion in the first ten months of 2026 versus 2024, while exports of those goods elsewhere rose C$3.78 billion.",
-      "why": "Commodity export gains can conceal manufacturing weakness.",
-      "source": "https://www.reuters.com/markets/us/canada-diversifies-trade-tariff-free-sectors-while-manufacturers-struggle-2026-12-22/"
+      "title": "Starship achieves first full-system recovery",
+      "summary": "Reuters reports both rocket stages were recovered during Flight 16, with the spacecraft caught Tuesday after the booster Monday.",
+      "why": "A milestone toward reusable orbital transport; routine reuse and lower costs remain unproven.",
+      "source": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
     },
     {
-      "category": "Canada / Clean technology",
+      "category": "Quantum / Canada",
       "date": "Dec 21",
-      "title": "Canada opens applications for up to C$1 billion in zero-emission transit funding",
-      "summary": "Planning and capital project applications are open under the Zero Emission Transit Fund.",
-      "why": "Potential demand for electric transit and charging infrastructure; funding is not yet awarded.",
-      "source": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/now-accepting-project-funding-applications-under-the-zero-emission-transit-fund.html"
+      "title": "Canada proposes C$200 million for quantum computing",
+      "summary": "Phase 2 of the Quantum Champions Program would support eligible domestic companies pursuing fault-tolerant computing. Intake is expected in early 2027.",
+      "why": "Supports domestic computing capability; contributions are proposed, not awarded.",
+      "source": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html"
     },
     {
-      "category": "AI / Markets",
-      "date": "Dec 21",
-      "title": "Anthropic shares fall on Nasdaq-100 debut",
-      "summary": "Reuters reported a sharp decline on the first day of index membership, after shares had risen 87% from their IPO price through Friday.",
-      "why": "Index inclusion does not guarantee price support.",
-      "source": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/"
+      "category": "Meteorology / Space",
+      "date": "Dec 22",
+      "title": "European weather satellite launch postponed to January",
+      "summary": "CNES reports a ground-support technical issue delayed Metop-SGB1 until early January 2027; exact date pending.",
+      "why": "Delays new observations for weather forecasting and climate monitoring.",
+      "source": "https://cnes.fr/communiques/10e-mission-commerciale-dariane-6-lancement-satellite-metop-sgb1"
     }
   ],
   "research": {
-    "title": "Predicting unprecedented hot temperature extreme occurrences up to a year in advance",
-    "summary": "Nature Communications, Dec 21: initialized CMIP6 climate hindcasts showed predictive skill for next-year unprecedented heat in some predominantly tropical regions. This is not a validated Canadian forecast.",
-    "source": "https://www.nature.com/articles/s41467-026-80888-9"
+    "title": "Combined warming and drought accelerate microbial organic matter decomposition and suppress methanogenesis in peatlands",
+    "summary": "Nature Communications, Dec 22: a whole-ecosystem experiment links warming and drought to microbial decomposition and reduced methane-producing activity during drought. Canadian regional extrapolation requires validation.",
+    "source": "https://www.nature.com/articles/s41467-026-80835-8"
   }
 }
