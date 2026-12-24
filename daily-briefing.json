@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-23 08:24 EST (Toronto)",
-  "notice": "Four developments and one research paper, dated December 21–23.",
+  "updated": "2026-12-24 08:54 EST (Toronto)",
+  "notice": "Four new developments and one peer-reviewed research paper. Reports dated December 23–24.",
   "stories": [
     {
-      "category": "AI / Toronto",
-      "date": "Dec 22",
-      "title": "OpenAI announces Toronto office",
-      "summary": "OpenAI confirmed a Toronto expansion and substantial hiring plans. Global News reports capacity for about 100 staff; hiring timing is unspecified.",
-      "why": "New local AI career and research opportunities.",
-      "source": "https://openai.com/index/opening-an-openai-office-in-canada/"
+      "category": "AI chips / Critical minerals",
+      "date": "Dec 24",
+      "title": "US and China extend trade truce for six months",
+      "summary": "Reuters reports the agreement extends tariff arrangements until July 10, 2027. Separately, Beijing is considering wider rare-earth export controls; no decision has been announced.",
+      "why": "Reduces immediate trade uncertainty, but semiconductor and magnet supply chains remain exposed.",
+      "source": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
     },
     {
-      "category": "Space",
-      "date": "Dec 22",
-      "title": "Starship achieves first full-system recovery",
-      "summary": "Reuters reports both rocket stages were recovered during Flight 16, with the spacecraft caught Tuesday after the booster Monday.",
-      "why": "A milestone toward reusable orbital transport; routine reuse and lower costs remain unproven.",
-      "source": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
+      "category": "Ontario / Meteorology",
+      "date": "Dec 23–24",
+      "title": "Winter storms threaten Christmas travel",
+      "summary": "Southern Ontario faces rain and unusually mild conditions before temperatures fall on Christmas Day. Northern Ontario faces snow and freezing drizzle.",
+      "why": "Changing road conditions warrant checking official alerts before travel.",
+      "source": "https://calgary.citynews.ca/2026/12/23/winter-storms-across-canada-threaten-holiday-travel-ahead-of-christmas/"
     },
     {
-      "category": "Quantum / Canada",
-      "date": "Dec 21",
-      "title": "Canada proposes C$200 million for quantum computing",
-      "summary": "Phase 2 of the Quantum Champions Program would support eligible domestic companies pursuing fault-tolerant computing. Intake is expected in early 2027.",
-      "why": "Supports domestic computing capability; contributions are proposed, not awarded.",
-      "source": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html"
+      "category": "Canadian economy",
+      "date": "Dec 23",
+      "title": "Canadian GDP rebounds 0.2% in October",
+      "summary": "Goods-producing output rose 1.2%, while services fell 0.2%. Statistics Canada's preliminary November estimate is a 0.1% contraction.",
+      "why": "The uneven recovery complicates interest-rate expectations; November data remain provisional.",
+      "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm"
     },
     {
-      "category": "Meteorology / Space",
-      "date": "Dec 22",
-      "title": "European weather satellite launch postponed to January",
-      "summary": "CNES reports a ground-support technical issue delayed Metop-SGB1 until early January 2027; exact date pending.",
-      "why": "Delays new observations for weather forecasting and climate monitoring.",
-      "source": "https://cnes.fr/communiques/10e-mission-commerciale-dariane-6-lancement-satellite-metop-sgb1"
+      "category": "Space / Canada",
+      "date": "Dec 24",
+      "title": "Canadian astronaut scheduled for ISS cooling-system repair",
+      "summary": "Joshua Kutryk and Anil Menon are scheduled to work on an external cooling loop that shut down Monday. Further repair work is planned for Saturday.",
+      "why": "Thermal management is critical to reliable orbital infrastructure; repairs are not yet confirmed complete.",
+      "source": "https://www.winnipegfreepress.com/canada/2026/12/24/in-the-news-housing-market-pressures-alberta-data-breach-and-a-canadian-spacewalk"
     }
   ],
   "research": {
-    "title": "Combined warming and drought accelerate microbial organic matter decomposition and suppress methanogenesis in peatlands",
-    "summary": "Nature Communications, Dec 22: a whole-ecosystem experiment links warming and drought to microbial decomposition and reduced methane-producing activity during drought. Canadian regional extrapolation requires validation.",
-    "source": "https://www.nature.com/articles/s41467-026-80835-8"
+    "title": "Indo-Pacific ocean heat transport lessens Atlantic Meridional overturning circulation effect on tropical rainfall",
+    "summary": "Nature Communications, December 23: simulations suggest Indo-Pacific heat transport partly compensates for weakened Atlantic circulation, although tropical rainfall shifts south. This is model evidence, not a confirmed future outcome.",
+    "source": "https://www.nature.com/articles/s41467-026-80946-2"
   }
 }
