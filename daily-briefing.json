@@ -1,38 +1,30 @@
 {
-  "updated": "2026-12-25 08:41 EST (Toronto)",
-  "notice": "Four newly featured developments. No new research paper verified in today's search.",
+  "updated": "2026-12-26 08:37 EST (Toronto)",
+  "notice": "Three newly featured reports; no new research paper verified.",
   "stories": [
     {
-      "category": "AI / Semiconductors",
-      "date": "Dec 24–25",
-      "title": "Trump says he will sign AI chip export bill",
-      "summary": "The US president told NBC on December 24 that he intends to approve Congress's new semiconductor export restrictions. Signature is not yet confirmed.",
-      "why": "A material update to congressional approval; global AI supply chains face tighter controls.",
-      "source": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-25-2026"
+      "category": "AI / Ontario",
+      "date": "Dec 26 (report)",
+      "title": "Municipal pauses challenge Ontario AI data centre expansion",
+      "summary": "Canadian Press reports seven moratoriums and a January hearing challenging Mississauga’s pause. Toronto voted for its pause earlier in December.",
+      "why": "Power, water and municipal approvals constrain AI infrastructure growth.",
+      "source": "https://www.cjme.com/2026/12/26/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/"
     },
     {
-      "category": "AI / Privacy",
-      "date": "Dec 24",
-      "title": "Dutch court orders halt to Meta smart glasses sales",
-      "summary": "An interim ruling restricts sales in the Netherlands and use of recordings of Dutch residents for AI training. Meta plans to appeal.",
-      "why": "Privacy safeguards for wearable AI and training data face increased scrutiny.",
-      "source": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+      "category": "Batteries / Canada",
+      "date": "Dec 26 (report; data through November)",
+      "title": "Canadian EV rebates exceed C$460 million as sales lag",
+      "summary": "Transport Canada data cited by Canadian Press show 105,451 vehicles received rebates. EVs accounted for 11% of new vehicle sales in 2026 to date.",
+      "why": "Subsidy uptake does not necessarily translate into rapid battery-market growth.",
+      "source": "https://panow.com/2026/12/26/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/"
     },
     {
-      "category": "Space",
-      "date": "Dec 25",
-      "title": "China announces eight space missions for 2027",
-      "summary": "Plans include Chang’e-7 lunar south pole exploration and a Lanyue-1 lunar lander test, according to reporting citing Chinese state media.",
-      "why": "Robotic exploration and precision landing are advancing; planned missions are not completed achievements.",
-      "source": "https://m.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572"
-    },
-    {
-      "category": "Global affairs",
-      "date": "Dec 25",
-      "title": "Christmas ceasefire in Ukraine remains fragile",
-      "summary": "Associated Press reports civilian deaths and mutual accusations of violations during the temporary ceasefire.",
-      "why": "The holiday pause offers limited respite but does not establish a durable peace.",
-      "source": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0"
+      "category": "Canada / Trade",
+      "date": "Dec 26 (publication)",
+      "title": "Poll finds 55% favour delaying US trade deal until Trump leaves office",
+      "summary": "An Ipsos poll reported by Global News finds majority support for delaying a deal. This is public opinion, not government policy.",
+      "why": "Trade uncertainty matters for Ontario manufacturing and investment.",
+      "source": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/"
     }
   ],
   "research": null
