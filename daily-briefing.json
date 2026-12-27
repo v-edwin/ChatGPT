@@ -1,31 +1,43 @@
 {
-  "updated": "2026-12-26 08:37 EST (Toronto)",
-  "notice": "Three newly featured reports; no new research paper verified.",
+  "updated": "2026-12-27 08:22 EST (Toronto)",
+  "notice": "Four newly featured reports and one research paper published December 22.",
   "stories": [
     {
-      "category": "AI / Ontario",
-      "date": "Dec 26 (report)",
-      "title": "Municipal pauses challenge Ontario AI data centre expansion",
-      "summary": "Canadian Press reports seven moratoriums and a January hearing challenging Mississauga’s pause. Toronto voted for its pause earlier in December.",
-      "why": "Power, water and municipal approvals constrain AI infrastructure growth.",
-      "source": "https://www.cjme.com/2026/12/26/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/"
+      "category": "AI chips",
+      "date": "Dec 27",
+      "title": "SK Hynix begins HBM4E production",
+      "summary": "The company announced initial production of next-generation high-bandwidth memory; customer shipment timing remains unspecified.",
+      "why": "Memory bandwidth and power efficiency constrain AI computing.",
+      "source": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
     },
     {
-      "category": "Batteries / Canada",
-      "date": "Dec 26 (report; data through November)",
-      "title": "Canadian EV rebates exceed C$460 million as sales lag",
-      "summary": "Transport Canada data cited by Canadian Press show 105,451 vehicles received rebates. EVs accounted for 11% of new vehicle sales in 2026 to date.",
-      "why": "Subsidy uptake does not necessarily translate into rapid battery-market growth.",
-      "source": "https://panow.com/2026/12/26/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/"
+      "category": "Climate / Energy",
+      "date": "Dec 27 (report)",
+      "title": "Quebec hydropower exports face drought pressure",
+      "summary": "The Financial Times reports US deliveries in the first three quarters were 57% below the same period in 2022, amid drought and rising demand.",
+      "why": "Hydrological variability creates electricity supply risks for AI infrastructure.",
+      "source": "https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f"
     },
     {
-      "category": "Canada / Trade",
-      "date": "Dec 26 (publication)",
-      "title": "Poll finds 55% favour delaying US trade deal until Trump leaves office",
-      "summary": "An Ipsos poll reported by Global News finds majority support for delaying a deal. This is public opinion, not government policy.",
-      "why": "Trade uncertainty matters for Ontario manufacturing and investment.",
-      "source": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/"
+      "category": "Canada / Cybersecurity",
+      "date": "Dec 26 (disclosure)",
+      "title": "Rogers warns of possible customer data exposure",
+      "summary": "An internal system was accessed without authorization. Contact and account details may be affected in three provinces, including Ontario; Rogers says passwords and financial information were not included.",
+      "why": "Customers should watch for targeted phishing.",
+      "source": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+    },
+    {
+      "category": "Space",
+      "date": "Dec 27",
+      "title": "Joshua Kutryk scheduled for fourth spacewalk",
+      "summary": "The Canadian astronaut is scheduled to continue ISS cooling repairs after setting a Canadian spacewalking record on December 24. Completion is not confirmed.",
+      "why": "Thermal management is essential for orbital infrastructure.",
+      "source": "https://toronto.citynews.ca/2026/12/27/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/"
     }
   ],
-  "research": null
+  "research": {
+    "title": "Undisturbed forest canopies slow understory warming by more than one-third across Europe",
+    "summary": "Nature Climate Change, Dec 22. A machine learning reconstruction at 30 m resolution using 4,373 temperature series estimates warming of 0.30°C per decade below canopies versus 0.51°C outside. Canadian applicability requires validation.",
+    "source": "https://www.nature.com/articles/s41558-026-02824-5"
+  }
 }
