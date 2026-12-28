@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-27 08:22 EST (Toronto)",
-  "notice": "Four newly featured reports and one research paper published December 22.",
+  "updated": "2026-12-28 08:42 EST (Toronto)",
+  "notice": "Three new developments, one newly featured Canadian technology report and one research paper from December 21.",
   "stories": [
     {
-      "category": "AI chips",
-      "date": "Dec 27",
-      "title": "SK Hynix begins HBM4E production",
-      "summary": "The company announced initial production of next-generation high-bandwidth memory; customer shipment timing remains unspecified.",
-      "why": "Memory bandwidth and power efficiency constrain AI computing.",
-      "source": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
+      "category": "Global affairs",
+      "date": "Dec 28",
+      "title": "US launches airstrikes on Cuba",
+      "summary": "AP reports US military action against Cuba. Washington claims a security threat; Havana disputes it. The extent of the alleged threat is not independently established.",
+      "why": "Escalation raises regional security and travel risks.",
+      "source": "https://toronto.citynews.ca/2026/12/28/u-s-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months/"
     },
     {
-      "category": "Climate / Energy",
-      "date": "Dec 27 (report)",
-      "title": "Quebec hydropower exports face drought pressure",
-      "summary": "The Financial Times reports US deliveries in the first three quarters were 57% below the same period in 2022, amid drought and rising demand.",
-      "why": "Hydrological variability creates electricity supply risks for AI infrastructure.",
-      "source": "https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f"
+      "category": "AI / Cybersecurity",
+      "date": "Dec 28",
+      "title": "Chinese banks plan cybersecurity budget increases",
+      "summary": "Reuters sources say major state-owned banks plan increases of 10–15% in 2027, including trials of quantum-resistant encryption.",
+      "why": "AI-assisted threats are increasing demand for defensive security; plans are not confirmed expenditures.",
+      "source": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"
     },
     {
-      "category": "Canada / Cybersecurity",
-      "date": "Dec 26 (disclosure)",
-      "title": "Rogers warns of possible customer data exposure",
-      "summary": "An internal system was accessed without authorization. Contact and account details may be affected in three provinces, including Ontario; Rogers says passwords and financial information were not included.",
-      "why": "Customers should watch for targeted phishing.",
-      "source": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+      "category": "Markets / AI chips",
+      "date": "Dec 28",
+      "title": "US stock futures decline as chip restrictions and Cuba tensions weigh",
+      "summary": "At 8:05 a.m. ET, Dow futures fell 0.41%, S&P 500 futures 0.60% and Nasdaq 100 futures 0.99%. Trump now says he will allow the chip bill to become law without signing.",
+      "why": "Semiconductor and geopolitical risks are affecting sentiment; futures are not closing prices.",
+      "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
     },
     {
-      "category": "Space",
-      "date": "Dec 27",
-      "title": "Joshua Kutryk scheduled for fourth spacewalk",
-      "summary": "The Canadian astronaut is scheduled to continue ISS cooling repairs after setting a Canadian spacewalking record on December 24. Completion is not confirmed.",
-      "why": "Thermal management is essential for orbital infrastructure.",
-      "source": "https://toronto.citynews.ca/2026/12/27/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/"
+      "category": "Canada / Space AI",
+      "date": "Dec 28 (report)",
+      "title": "Montreal medical AI assistant undergoes orbital testing",
+      "summary": "Canadian Press reports Paratus Medical's ADAMS prototype is being tested aboard the ISS. Offline operation is a development goal; voice recognition still has errors.",
+      "why": "Remote medical support could benefit space missions and underserved communities, but clinical safety needs validation.",
+      "source": "https://toronto.citynews.ca/2026/12/28/behind-the-montreal-company-testing-medical-technology-in-space/"
     }
   ],
   "research": {
-    "title": "Undisturbed forest canopies slow understory warming by more than one-third across Europe",
-    "summary": "Nature Climate Change, Dec 22. A machine learning reconstruction at 30 m resolution using 4,373 temperature series estimates warming of 0.30°C per decade below canopies versus 0.51°C outside. Canadian applicability requires validation.",
-    "source": "https://www.nature.com/articles/s41558-026-02824-5"
+    "title": "Intensification and expansion of heatwaves across Brazil since 1979",
+    "summary": "Scientific Reports, December 21. Peer-reviewed accepted article examines rising heatwave trends and their relationship with climate variability and drought. Canadian applicability requires separate validation.",
+    "source": "https://www.nature.com/articles/s41598-026-84672-z"
   }
 }
