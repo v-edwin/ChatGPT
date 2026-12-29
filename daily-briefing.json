@@ -1,43 +1,47 @@
 {
-  "updated": "2026-12-28 08:42 EST (Toronto)",
-  "notice": "Three new developments, one newly featured Canadian technology report and one research paper from December 21.",
+  "updated": "2026-12-29 08:12 EST (Toronto)",
+  "notice": "Four new developments and one newly published market analysis. No new research paper verified.",
   "stories": [
     {
+      "category": "Space technology",
+      "date": "Dec 28",
+      "title": "Rocket Lab completes record 26th Electron launch of 2026",
+      "summary": "Rocket Lab reports its 105th Electron mission deployed an Earth observation satellite into a 470 km orbit. It reports 100% mission success in 2026.",
+      "why": "Launch cadence and reliability matter for commercial Earth observation; company-reported operational success is not proof of profitability.",
+      "source": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/"
+    },
+    {
+      "category": "Markets",
+      "date": "Dec 29",
+      "title": "US Treasury yields rise to 5.10%",
+      "summary": "Barron's reports the 10-year yield rose seven basis points and Nasdaq 100 futures fell 0.4% in early trading.",
+      "why": "Higher discount rates can pressure growth-stock valuations; these are early snapshots.",
+      "source": "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/stock-futures-drop-as-bond-yields-keep-rising-SX7icUhuLGuwEGPn4gJp"
+    },
+    {
       "category": "Global affairs",
-      "date": "Dec 28",
-      "title": "US launches airstrikes on Cuba",
-      "summary": "AP reports US military action against Cuba. Washington claims a security threat; Havana disputes it. The extent of the alleged threat is not independently established.",
-      "why": "Escalation raises regional security and travel risks.",
-      "source": "https://toronto.citynews.ca/2026/12/28/u-s-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months/"
+      "date": "Dec 29",
+      "title": "US faces congressional pressure over Cuba strikes",
+      "summary": "Reuters reports House Democrats plan a war powers resolution next week; Canada, Mexico and Brazil urged restraint. US officials told Reuters intelligence did not indicate Cuban capability to launch a drone attack on the US.",
+      "why": "The proposed resolution and planned diplomatic talks are new developments; further escalation remains uncertain.",
+      "source": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/"
     },
     {
-      "category": "AI / Cybersecurity",
-      "date": "Dec 28",
-      "title": "Chinese banks plan cybersecurity budget increases",
-      "summary": "Reuters sources say major state-owned banks plan increases of 10–15% in 2027, including trials of quantum-resistant encryption.",
-      "why": "AI-assisted threats are increasing demand for defensive security; plans are not confirmed expenditures.",
-      "source": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"
+      "category": "Global affairs",
+      "date": "Dec 29",
+      "title": "Russia and Ukraine plan exchange of 1,400 prisoners",
+      "summary": "Both sides expect to receive 700 prisoners on December 30 ahead of a planned holiday ceasefire.",
+      "why": "Humanitarian progress does not establish a durable peace; the exchange is not yet completed.",
+      "source": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
     },
     {
-      "category": "Markets / AI chips",
-      "date": "Dec 28",
-      "title": "US stock futures decline as chip restrictions and Cuba tensions weigh",
-      "summary": "At 8:05 a.m. ET, Dow futures fell 0.41%, S&P 500 futures 0.60% and Nasdaq 100 futures 0.99%. Trump now says he will allow the chip bill to become law without signing.",
-      "why": "Semiconductor and geopolitical risks are affecting sentiment; futures are not closing prices.",
-      "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
-    },
-    {
-      "category": "Canada / Space AI",
-      "date": "Dec 28 (report)",
-      "title": "Montreal medical AI assistant undergoes orbital testing",
-      "summary": "Canadian Press reports Paratus Medical's ADAMS prototype is being tested aboard the ISS. Offline operation is a development goal; voice recognition still has errors.",
-      "why": "Remote medical support could benefit space missions and underserved communities, but clinical safety needs validation.",
-      "source": "https://toronto.citynews.ca/2026/12/28/behind-the-montreal-company-testing-medical-technology-in-space/"
+      "category": "AI / Markets analysis",
+      "date": "Dec 29",
+      "title": "AI investors look beyond infrastructure toward measurable profits",
+      "summary": "Reuters reports Goldman Sachs forecasts hyperscaler capital spending of US$1.2 trillion in 2027 versus about US$800 billion in 2026. Evidence of widespread AI-driven profit gains remains limited.",
+      "why": "Enterprise AI evaluation should measure realized productivity and margins, not merely adoption. Spending estimates are forecasts.",
+      "source": "https://www.reuters.com/legal/transactional/ai-trade-faces-tougher-test-investors-seek-winners-beyond-tech-2027-2026-12-29/"
     }
   ],
-  "research": {
-    "title": "Intensification and expansion of heatwaves across Brazil since 1979",
-    "summary": "Scientific Reports, December 21. Peer-reviewed accepted article examines rising heatwave trends and their relationship with climate variability and drought. Canadian applicability requires separate validation.",
-    "source": "https://www.nature.com/articles/s41598-026-84672-z"
-  }
+  "research": null
 }
