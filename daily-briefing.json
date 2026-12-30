@@ -1,47 +1,35 @@
 {
-  "updated": "2026-12-29 08:12 EST (Toronto)",
-  "notice": "Four new developments and one newly published market analysis. No new research paper verified.",
+  "updated": "2026-12-30 08:52 EST (Toronto)",
+  "notice": "Three newly featured developments and one research paper published December 21. No material new Canadian headline verified.",
   "stories": [
     {
-      "category": "Space technology",
-      "date": "Dec 28",
-      "title": "Rocket Lab completes record 26th Electron launch of 2026",
-      "summary": "Rocket Lab reports its 105th Electron mission deployed an Earth observation satellite into a 470 km orbit. It reports 100% mission success in 2026.",
-      "why": "Launch cadence and reliability matter for commercial Earth observation; company-reported operational success is not proof of profitability.",
-      "source": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/"
+      "category": "AI / Cybersecurity",
+      "date": "Dec 29–30",
+      "title": "Google discloses theft of Gemini model code",
+      "summary": "Google says an intruder copied code from two Gemini models during December 24–25. It reports no evidence of model tampering or access to customer or training data. Whether model weights were taken remains unclear.",
+      "why": "AI testing environments require strong credential controls and protection of model assets.",
+      "source": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+    },
+    {
+      "category": "AI / Privacy",
+      "date": "Dec 30 report",
+      "title": "Anthropic removes Claude Desktop data collection test",
+      "summary": "Anthropic says a fraud-prevention test ran December 15–27 and affected fewer than 10% of eligible personal accounts using Claude Desktop; enterprise and API accounts were excluded.",
+      "why": "Fraud detection must balance data minimization and transparency.",
+      "source": "https://m.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
     },
     {
       "category": "Markets",
-      "date": "Dec 29",
-      "title": "US Treasury yields rise to 5.10%",
-      "summary": "Barron's reports the 10-year yield rose seven basis points and Nasdaq 100 futures fell 0.4% in early trading.",
-      "why": "Higher discount rates can pressure growth-stock valuations; these are early snapshots.",
-      "source": "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/stock-futures-drop-as-bond-yields-keep-rising-SX7icUhuLGuwEGPn4gJp"
-    },
-    {
-      "category": "Global affairs",
-      "date": "Dec 29",
-      "title": "US faces congressional pressure over Cuba strikes",
-      "summary": "Reuters reports House Democrats plan a war powers resolution next week; Canada, Mexico and Brazil urged restraint. US officials told Reuters intelligence did not indicate Cuban capability to launch a drone attack on the US.",
-      "why": "The proposed resolution and planned diplomatic talks are new developments; further escalation remains uncertain.",
-      "source": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/"
-    },
-    {
-      "category": "Global affairs",
-      "date": "Dec 29",
-      "title": "Russia and Ukraine plan exchange of 1,400 prisoners",
-      "summary": "Both sides expect to receive 700 prisoners on December 30 ahead of a planned holiday ceasefire.",
-      "why": "Humanitarian progress does not establish a durable peace; the exchange is not yet completed.",
-      "source": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
-    },
-    {
-      "category": "AI / Markets analysis",
-      "date": "Dec 29",
-      "title": "AI investors look beyond infrastructure toward measurable profits",
-      "summary": "Reuters reports Goldman Sachs forecasts hyperscaler capital spending of US$1.2 trillion in 2027 versus about US$800 billion in 2026. Evidence of widespread AI-driven profit gains remains limited.",
-      "why": "Enterprise AI evaluation should measure realized productivity and margins, not merely adoption. Spending estimates are forecasts.",
-      "source": "https://www.reuters.com/legal/transactional/ai-trade-faces-tougher-test-investors-seek-winners-beyond-tech-2027-2026-12-29/"
+      "date": "Dec 29 close",
+      "title": "Alphabet declines following Gemini breach disclosure",
+      "summary": "UOB Kay Hian reports Alphabet fell 1.6%, the Nasdaq 0.61% and S&P 500 0.34% on December 29.",
+      "why": "Cybersecurity disclosures can affect valuations, although daily price moves have multiple drivers.",
+      "source": "https://assets.uobkh.com/uploads/Wealth_Daily_20261230_2f1b6efe91.pdf#page=1"
     }
   ],
-  "research": null
+  "research": {
+    "title": "East Antarctic nitrogen isotope records reveal past climate variations",
+    "summary": "Published December 21 in Nature Communications. Ice-core nitrogen isotope measurements spanning 100,000–800,000 years provide independent constraints on temperature and snow accumulation and reveal variations missed by water-isotope reconstructions. This is paleoclimate evidence, not a Canadian heat-wave forecast.",
+    "source": "https://www.nature.com/articles/s41467-026-77003-3"
+  }
 }
