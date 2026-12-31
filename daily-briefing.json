@@ -1,35 +1,39 @@
 {
-  "updated": "2026-12-30 08:52 EST (Toronto)",
-  "notice": "Three newly featured developments and one research paper published December 21. No material new Canadian headline verified.",
+  "updated": "2026-12-31 08:38 EST (Toronto)",
+  "notice": "Four new developments. No sufficiently recent new research paper or material Canadian headline verified.",
   "stories": [
     {
       "category": "AI / Cybersecurity",
-      "date": "Dec 29–30",
-      "title": "Google discloses theft of Gemini model code",
-      "summary": "Google says an intruder copied code from two Gemini models during December 24–25. It reports no evidence of model tampering or access to customer or training data. Whether model weights were taken remains unclear.",
-      "why": "AI testing environments require strong credential controls and protection of model assets.",
-      "source": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+      "date": "Dec 30, 2026",
+      "title": "NIST accelerates transition to post-quantum cryptography",
+      "summary": "NIST deprecated smaller elliptic curves including P-256 and Ed25519 and plans to disallow new uses after 2027, with legacy exceptions. The guidance does not establish widespread successful attacks.",
+      "why": "Enterprise security teams should inventory cryptographic dependencies and plan migration.",
+      "source": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
     },
     {
-      "category": "AI / Privacy",
-      "date": "Dec 30 report",
-      "title": "Anthropic removes Claude Desktop data collection test",
-      "summary": "Anthropic says a fraud-prevention test ran December 15–27 and affected fewer than 10% of eligible personal accounts using Claude Desktop; enterprise and API accounts were excluded.",
-      "why": "Fraud detection must balance data minimization and transparency.",
-      "source": "https://m.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
+      "category": "AI / Energy",
+      "date": "Dec 30–31, 2026",
+      "title": "Xcel Energy discloses $8 billion AI data-center power deal",
+      "summary": "A 20-year agreement with an unnamed hyperscaler would be supported by 4,400 MW of new generation. Regulatory approval is expected to be sought in 2027.",
+      "why": "Power supply is a major constraint on AI infrastructure expansion; planned capacity is not operational capacity.",
+      "source": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
     },
     {
-      "category": "Markets",
-      "date": "Dec 29 close",
-      "title": "Alphabet declines following Gemini breach disclosure",
-      "summary": "UOB Kay Hian reports Alphabet fell 1.6%, the Nasdaq 0.61% and S&P 500 0.34% on December 29.",
-      "why": "Cybersecurity disclosures can affect valuations, although daily price moves have multiple drivers.",
-      "source": "https://assets.uobkh.com/uploads/Wealth_Daily_20261230_2f1b6efe91.pdf#page=1"
+      "category": "Semiconductors",
+      "date": "Dec 31, 2026",
+      "title": "Chinese chipmakers remain dependent on foreign equipment",
+      "summary": "Reuters reviewed more than 50 corporate records documenting reliance on imported machinery, parts and technical expertise ahead of new US restrictions expected January 1.",
+      "why": "Maintenance restrictions could affect existing manufacturing capacity, not just future expansion.",
+      "source": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/"
+    },
+    {
+      "category": "Aviation / Global",
+      "date": "Dec 31, 2026",
+      "title": "US signs aviation safety legislation",
+      "summary": "The law requires larger aircraft operators to install technology that displays nearby aircraft by the end of 2031 and strengthens civilian-military aviation coordination.",
+      "why": "The legislation aims to reduce collision risk; its effectiveness will depend on implementation.",
+      "source": "https://www.reuters.com/legal/government/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-2026-12-31/"
     }
   ],
-  "research": {
-    "title": "East Antarctic nitrogen isotope records reveal past climate variations",
-    "summary": "Published December 21 in Nature Communications. Ice-core nitrogen isotope measurements spanning 100,000–800,000 years provide independent constraints on temperature and snow accumulation and reveal variations missed by water-isotope reconstructions. This is paleoclimate evidence, not a Canadian heat-wave forecast.",
-    "source": "https://www.nature.com/articles/s41467-026-77003-3"
-  }
+  "research": null
 }
