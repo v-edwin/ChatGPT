@@ -1,39 +1,27 @@
 {
-  "updated": "2026-12-31 08:38 EST (Toronto)",
-  "notice": "Four new developments. No sufficiently recent new research paper or material Canadian headline verified.",
+  "updated": "2027-01-01 08:17 EST (Toronto)",
+  "notice": "Two new developments and one newly featured research paper.",
   "stories": [
     {
-      "category": "AI / Cybersecurity",
-      "date": "Dec 30, 2026",
-      "title": "NIST accelerates transition to post-quantum cryptography",
-      "summary": "NIST deprecated smaller elliptic curves including P-256 and Ed25519 and plans to disallow new uses after 2027, with legacy exceptions. The guidance does not establish widespread successful attacks.",
-      "why": "Enterprise security teams should inventory cryptographic dependencies and plan migration.",
-      "source": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+      "category": "Canada / Trade",
+      "date": "Dec 31, 2026; updated Jan 1, 2027",
+      "title": "US announces increase in Canadian auto tariffs to 35%",
+      "summary": "Reuters reports an increase from 25% to 35%, effective within a week of Commerce Department publication. Qualifying vehicles and core parts face duties on non-US content. Canada is reviewing countermeasures.",
+      "why": "Ontario automotive manufacturing and integrated supply chains face renewed cost pressure.",
+      "source": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
     },
     {
-      "category": "AI / Energy",
-      "date": "Dec 30–31, 2026",
-      "title": "Xcel Energy discloses $8 billion AI data-center power deal",
-      "summary": "A 20-year agreement with an unnamed hyperscaler would be supported by 4,400 MW of new generation. Regulatory approval is expected to be sought in 2027.",
-      "why": "Power supply is a major constraint on AI infrastructure expansion; planned capacity is not operational capacity.",
-      "source": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
-    },
-    {
-      "category": "Semiconductors",
-      "date": "Dec 31, 2026",
-      "title": "Chinese chipmakers remain dependent on foreign equipment",
-      "summary": "Reuters reviewed more than 50 corporate records documenting reliance on imported machinery, parts and technical expertise ahead of new US restrictions expected January 1.",
-      "why": "Maintenance restrictions could affect existing manufacturing capacity, not just future expansion.",
-      "source": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/"
-    },
-    {
-      "category": "Aviation / Global",
-      "date": "Dec 31, 2026",
-      "title": "US signs aviation safety legislation",
-      "summary": "The law requires larger aircraft operators to install technology that displays nearby aircraft by the end of 2031 and strengthens civilian-military aviation coordination.",
-      "why": "The legislation aims to reduce collision risk; its effectiveness will depend on implementation.",
-      "source": "https://www.reuters.com/legal/government/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-2026-12-31/"
+      "category": "AI / Governance",
+      "date": "Jan 1, 2027",
+      "title": "New York frontier AI safety law takes effect",
+      "summary": "The RAISE Act introduces safety disclosure and incident reporting obligations for covered frontier AI developers, including a 72-hour reporting requirement.",
+      "why": "AI governance increasingly requires documented safety processes and incident response.",
+      "source": "https://www.legal500.com/intelligence/united-states/technology/new-york-finalizes-raise-act-for-frontier-ai-models%3B-law-takes-effect-january-1-2027"
     }
   ],
-  "research": null
+  "research": {
+    "title": "Indo-Pacific ocean heat transport lessens Atlantic Meridional overturning circulation effect on tropical rainfall",
+    "summary": "Nature Communications, Dec 23, 2026. Climate simulations suggest Indo-Pacific currents partly compensate for reduced Atlantic northward heat transport, altering tropical rainfall responses. Accepted peer-reviewed manuscript; not a Canadian heat-wave forecast.",
+    "source": "https://doi.org/10.1038/s41467-026-80946-2"
+  }
 }
